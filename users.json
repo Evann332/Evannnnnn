@@ -1,0 +1,22 @@
+[
+  {
+    "username": "evan332",
+    "password": "evan2026",
+    "deviceId": "EVAN-DEVICE-9831-XYZ",
+    "subscriptionDetails": {
+      "expiryDate": "2026-12-31",
+      "expiryTime": "12:00:00",
+      "timePeriod": "PM"
+    }
+  },
+  {
+    "username": "vip",
+    "password": "pass1234",
+    "deviceId": "DEVICE-ID-FOR-ANOTHER-USER",
+    "subscriptionDetails": {
+      "expiryDate": "2026-09-15",
+      "expiryTime": "08:30:00",
+      "timePeriod": "AM"
+    }
+  }
+]
